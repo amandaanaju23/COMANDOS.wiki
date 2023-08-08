@@ -10,7 +10,7 @@ Use **cd ~[username]** para acessar o diretório inicial de outro usuário.
 
 Use **cd– (com um hífen)** para mover para os diretórios anteriores.
 
-_**Comando para criar pastas:**_ Use o comando mkdir para criar um ou vários diretórios de uma só vez e definir permissões para cada um deles. 
+**_Comando para criar pastas:_** Use o comando mkdir para criar um ou vários diretórios de uma só vez e definir permissões para cada um deles. 
 
 Aqui está a sintaxe básica:
 
