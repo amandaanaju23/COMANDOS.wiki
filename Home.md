@@ -36,7 +36,7 @@ Existem variações que você pode usar com o comando **Is**:
 **ls -a** vai mostrar todos os arquivos ocultos.
 **ls -lh** vai listar todos os tamanhos de arquivos em formatos fáceis, como MB, GB ou TB.
 
-_**Comando para copiar arquivos:**_Use o comando **cp** para copiar arquivos ou diretórios e seu conteúdo. Abaixo, listamos alguns exemplos.
+_**Comando para copiar arquivos:**_ Use o comando **cp** para copiar arquivos ou diretórios e seu conteúdo. Abaixo, listamos alguns exemplos.
 
 Para copiar um arquivo do diretório atual para outro, digite **cp** seguido do nome do arquivo e do diretório de destino. Por exemplo:
 
