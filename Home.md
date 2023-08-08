@@ -46,4 +46,12 @@ Para copiar arquivos para um diretório, digite os nomes dos arquivos seguidos d
 
 **cp nomedoarquivo1.txt nomedoarquivo2.txt nomedoarquivo3.txt /home/username/Documents**
 
-**_Comando para mover arquivos:_**
+**_Comando para mover arquivos:_** O uso mais comum do comando **mv** é mover arquivos, mas ele também pode ser usado para renomear arquivos.
+
+Basta digitar mv seguido do nome do arquivo e do diretório de destino. Por exemplo, você deseja mover o arquivo **nomedoarquivo.txt** para o diretório **/home/username/Documents:**
+
+**mv nomedoarquivo.txt /home/username/Documents**.
+
+Você também pode usar o **[comando mv]** para renomear um arquivo:
+
+**mv nomedoarquivo_antigo.txt nome_novo.txt**
