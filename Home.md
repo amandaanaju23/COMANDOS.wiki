@@ -18,4 +18,8 @@ Por exemplo, você deseja criar um diretório chamado **Music:**
 
 **mkdir Music**
 
-**Comando para deletar pastas:**
+**Comando para deletar pastas:** Para excluir permanentemente um diretório vazio, use o **[comando rmdir]**. Lembre-se de que o usuário que executa esse comando deve ter privilégios sudo no diretório pai.
+
+Por exemplo, você deseja remover um subdiretório vazio chamado personal1 e sua pasta principal mydir:
+
+**rmdir -p mydir/personal1**
