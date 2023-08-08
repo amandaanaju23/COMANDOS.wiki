@@ -1,3 +1,5 @@
+
+***
 ## # 1- Comandos basicos Linux
 
 **Comando para navegar entre arquivos:** Para navegar pelos arquivos e diretórios Linux, use o comando **cd**. Ele requer ou um caminho completo ou o nome de um diretório, dependendo do diretório atual em que você estiver.
@@ -8,7 +10,7 @@ Use **cd ~[username]** para acessar o diretório inicial de outro usuário.
 
 Use **cd– (com um hífen)** para mover para os diretórios anteriores.
 
-**Comando para criar pastas:** Use o comando mkdir para criar um ou vários diretórios de uma só vez e definir permissões para cada um deles. 
+_**Comando para criar pastas:**_ Use o comando mkdir para criar um ou vários diretórios de uma só vez e definir permissões para cada um deles. 
 
 Aqui está a sintaxe básica:
 
@@ -23,3 +25,4 @@ Por exemplo, você deseja criar um diretório chamado **Music:**
 Por exemplo, você deseja remover um subdiretório vazio chamado personal1 e sua pasta principal mydir:
 
 **rmdir -p mydir/personal1**
+__
