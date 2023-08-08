@@ -2,7 +2,7 @@
 ***
 ## # 1- Comandos basicos Linux
 
-**Comando para navegar entre arquivos:** Para navegar pelos arquivos e diretórios Linux, use o comando **cd**. Ele requer ou um caminho completo ou o nome de um diretório, dependendo do diretório atual em que você estiver.
+_**Comando para navegar entre arquivos:**_ Para navegar pelos arquivos e diretórios Linux, use o comando **cd**. Ele requer ou um caminho completo ou o nome de um diretório, dependendo do diretório atual em que você estiver.
 
 Use **cd ..** (com dois pontos seguidos) para subir diretório acima
 
@@ -20,7 +20,7 @@ Por exemplo, você deseja criar um diretório chamado **Music:**
 
 **mkdir Music**
 
-**Comando para deletar pastas:** Para excluir permanentemente um diretório vazio, use o **[comando rmdir]**. Lembre-se de que o usuário que executa esse comando deve ter privilégios sudo no diretório pai.
+_**Comando para deletar pastas:**_ Para excluir permanentemente um diretório vazio, use o **[comando rmdir]**. Lembre-se de que o usuário que executa esse comando deve ter privilégios sudo no diretório pai.
 
 Por exemplo, você deseja remover um subdiretório vazio chamado personal1 e sua pasta principal mydir:
 
