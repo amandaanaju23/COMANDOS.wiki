@@ -25,4 +25,6 @@ _**Comando para deletar pastas:**_ Para excluir permanentemente um diretório va
 Por exemplo, você deseja remover um subdiretório vazio chamado personal1 e sua pasta principal mydir:
 
 **rmdir -p mydir/personal1**
+
+**_Comando para exibir arquivos:_**
 __
