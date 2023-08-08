@@ -55,3 +55,5 @@ Basta digitar mv seguido do nome do arquivo e do diretório de destino. Por exem
 Você também pode usar o **[comando mv]** para renomear um arquivo:
 
 **mv nomedoarquivo_antigo.txt nome_novo.txt**
+
+referencia:https://www.hostinger.com.br/tutoriais/comandos-linux
