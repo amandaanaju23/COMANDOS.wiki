@@ -17,3 +17,5 @@ Aqui está a sintaxe básica:
 Por exemplo, você deseja criar um diretório chamado **Music:**
 
 **mkdir Music**
+
+**Comando para deletar pastas:**
