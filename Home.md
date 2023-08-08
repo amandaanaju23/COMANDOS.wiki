@@ -45,3 +45,5 @@ Para copiar um arquivo do diretório atual para outro, digite **cp** seguido do 
 Para copiar arquivos para um diretório, digite os nomes dos arquivos seguidos do diretório de destino:
 
 **cp nomedoarquivo1.txt nomedoarquivo2.txt nomedoarquivo3.txt /home/username/Documents**
+
+**_Comando para mover arquivos:_**
