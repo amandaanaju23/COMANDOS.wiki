@@ -26,5 +26,12 @@ Por exemplo, você deseja remover um subdiretório vazio chamado personal1 e sua
 
 **rmdir -p mydir/personal1**
 
-**_Comando para exibir arquivos:_** Digite o comando ** ls -t** para listar os arquivos ou diretórios e ordená-los pela última data e hora de modificação em ordem descendente (do maior para o menor).
-__
+**_Comando para exibir arquivos:_** O comando **ls** é usado para visualizar conteúdos em um diretório. Por padrão, esse comando vai mostrar os conteúdos apenas do diretório atual em que você estiver.
+
+Se você quiser ver o conteúdo de outros diretórios, digite **ls** e, então, o caminho do diretório. Por exemplo, digite **ls /home/username/Document**s para ver os conteúdos de Documents.
+
+Existem variações que você pode usar com o comando **Is**:
+
+**ls -R** vai listar todos os arquivos nos subdiretórios.
+**ls -a** vai mostrar todos os arquivos ocultos.
+**ls -lh** vai listar todos os tamanhos de arquivos em formatos fáceis, como MB, GB ou TB.
