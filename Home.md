@@ -26,5 +26,5 @@ Por exemplo, você deseja remover um subdiretório vazio chamado personal1 e sua
 
 **rmdir -p mydir/personal1**
 
-**_Comando para exibir arquivos:_** Digite o comando** ls -t** para listar os arquivos ou diretórios e ordená-los pela última data e hora de modificação em ordem descendente (do maior para o menor).
+**_Comando para exibir arquivos:_** Digite o comando ** ls -t** para listar os arquivos ou diretórios e ordená-los pela última data e hora de modificação em ordem descendente (do maior para o menor).
 __
