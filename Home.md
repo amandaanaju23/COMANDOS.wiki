@@ -56,4 +56,9 @@ Você também pode usar o **[comando mv]** para renomear um arquivo:
 
 **mv nomedoarquivo_antigo.txt nome_novo.txt**
 
+**`Comando para listar arquivos e diretorios:`** **ls**
+
+**`Comando para criar um arquivo:`** **cat**
+
+
 referencia:https://www.hostinger.com.br/tutoriais/comandos-linux
