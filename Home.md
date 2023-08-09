@@ -60,5 +60,7 @@ _**Comando para listar arquivos e diretorios:**_ **ls**
 
 _**Comando para criar um arquivo:**_ **cat**
 
+_**Comando para exibir conteúdo do arquivo criado cat:**_
+
 
 referencia:https://www.hostinger.com.br/tutoriais/comandos-linux
